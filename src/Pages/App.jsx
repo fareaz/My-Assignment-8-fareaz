@@ -20,7 +20,7 @@ const App = ({ app }) => {
             
 
             <div className="mt-4 flex justify-between text-sm text-gray-600">
-                <div className="badge badge-outline bg-[#F1F5E8] text-[#00D390]"><IoMdDownload />{app.downloads}</div>
+                <div className="badge badge-outline bg-[#F1F5E8] text-[#00D390]"><IoMdDownload />{app.downloads}M</div>
                 <div className="badge badge-outline bg-[#FFF0E1] text-[#FF8811]"><FaStar />{app.ratingAvg} </div>
             </div>
           </div>

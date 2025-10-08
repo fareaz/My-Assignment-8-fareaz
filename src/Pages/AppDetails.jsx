@@ -86,7 +86,7 @@ const handleInstall = (id) => {
                       Downloads
                     </p>
                     <p className="text-xl font-extrabold text-gray-900">
-                      {downloads}
+                      {downloads} M
                     </p>
                   </div>
                 </div>
