@@ -5,23 +5,23 @@ import { FaGithub } from 'react-icons/fa';
 
 
 const Navbar = () => {{
-   
+    const [active, setActive] = useState("");
 const links = 
     <>
-      <NavLink to="/" >
-        <li className={"m-2 cursor-pointer hover:text-[#9F62F2] hover:font-bold text-black font-semibold"}>
+      <NavLink to="/" onClick={() => setActive("home")}>
+        <li className={`m-2 cursor-pointer ${active === "home" ? "text-[#9F62F2] font-bold underline" : "text-black font-semibold"}`}>
           Home
         </li>
       </NavLink>
 
-      <NavLink to="/apps" >
-        <li className={"m-2 cursor-pointer hover:text-[#9F62F2] hover:font-bold text-black font-semibold"}>
+      <NavLink to="/apps" onClick={() => setActive("apps")}>
+        <li className={`m-2 cursor-pointer ${active === "apps" ? "text-[#9F62F2] font-bold underline" : "text-black font-semibold"}`}>
           Apps
         </li>
       </NavLink>
 
-      <NavLink to="/installation" >
-        <li className={"m-2 cursor-pointer hover:text-[#9F62F2] hover:font-bold text-black font-semibold"}>
+      <NavLink to="/installation" onClick={() => setActive("installation")}>
+        <li className={`m-2 cursor-pointer ${active === "installation" ? "text-[#9F62F2] font-bold underline" : "text-black font-semibold"}`}>
           Installation
         </li>
       </NavLink>
@@ -64,7 +64,7 @@ const links =
       </div>
       <div className="navbar-end">
         <a
-         href="https://github.com/fareaz"
+         href="https://github.com/yourusername"
          target="_blank"
          className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white font-bold"> <FaGithub /> Contribute</a>
       </div>

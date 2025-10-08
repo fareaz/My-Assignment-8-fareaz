@@ -5,7 +5,7 @@ import Logo from "../assets/logo.png"
 
 const Footer = () => {
     return (
-        <footer className="text-center p-10 bg-[#000000] text-white rounded">
+        <footer className="text-center p-10 bg-[#000000c7] text-white rounded">
             <div className='flex flex-col md:flex-row items-center justify-between'>
                 <div className='flex items-center'>
                     <img src={Logo} alt="HERO.IO Logo" className="w-12 h-12" />

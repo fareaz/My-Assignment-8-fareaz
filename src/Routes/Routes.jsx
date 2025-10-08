@@ -4,7 +4,7 @@ import MainLayOut from "../Layout/MainLayOut";
 import Home from "../Pages/Home/Home";
 import Apps from "../Pages/Apps";
 import Installation from "../Pages/Installation";
-import AppDetails from "../Pages/Appdetails";
+import AppDetails from "../Pages/AppDetails";
 import ErrorPage from "../Pages/ErrorPage";
 
 const Routes = createBrowserRouter([
