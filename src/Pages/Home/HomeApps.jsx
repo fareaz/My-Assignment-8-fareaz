@@ -24,7 +24,9 @@ const HomeApps = () => {
         {homeApps.map((app) => <App key={app.id} app={app} />)}
       </div>
         <div className="flex justify-center mt-8">
-            
+            <Link to="/apps"
+                     className="btn hover:text-black bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white font-bold">
+                       Show All</Link>
         </div>
        
     </div>

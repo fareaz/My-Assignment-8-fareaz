@@ -18,7 +18,7 @@ const Home = () => {
   return (
     <div>
       <Banner></Banner>
-      <img className="mx-auto" src={bannerImg} alt="Banner" />
+      <img className="mx-auto mt-2" src={bannerImg} alt="Banner" />
       <BannerInfo></BannerInfo>
       <HomeApps></HomeApps>
     </div>

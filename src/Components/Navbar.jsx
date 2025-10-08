@@ -4,6 +4,7 @@ import Logo from "../assets/logo.png"
 import { FaGithub } from 'react-icons/fa';
 
 
+
 const Navbar = () => {{
     const [active, setActive] = useState("");
 const links = 
@@ -66,7 +67,7 @@ const links =
         <a
          href="https://github.com/yourusername"
          target="_blank"
-         className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white font-bold"> <FaGithub /> Contribute</a>
+         className="btn hover:text-black bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white font-bold"> <FaGithub /> Contribute</a>
       </div>
     </div>
   );

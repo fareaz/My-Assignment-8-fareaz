@@ -35,7 +35,7 @@ const Installation = () => {
   if (loading) return <Loader></Loader>
 
   return (
-    <div className="px-6 py-8 bg-gray-50">
+    <div className="px-6 py-8">
       <div className="flex flex-col items-center justify-center mb-6">
         <h1 className="text-3xl font-semibold text-gray-800 text-center">
           Your Installed Apps

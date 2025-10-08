@@ -1,6 +1,7 @@
 import React from "react";
 import { FaAppStoreIos, FaGooglePlay } from "react-icons/fa";
-
+import PlayStore from "../assets/PlayStore.png"
+import AppStore from "../assets/AppStore.png"
 
 const Banner = () => {
   return (
@@ -19,12 +20,12 @@ const Banner = () => {
             <a
                 href="https://play.google.com/store/apps"
                 target="_blank"
-             className="btn mr-2"> <FaGooglePlay />
+             className="btn mr-2"> <img className="h-5 w-5" src={PlayStore} alt="" />
              Google Play</a>
             <a
                 href="https://www.apple.com/app-store/"
                 target="_blank"
-                className="btn"> <FaAppStoreIos /> App Store</a>
+                className="btn"> <img className="h-5 w-5" src={AppStore} alt="" /> App Store</a>
           </div>
         
         </div>
