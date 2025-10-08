@@ -37,7 +37,7 @@ const Apps = () => {
         </label>
       </div>
       {loading ? (
-  <Loader count={20} />
+  <Loader />
 ) : searchedApps.length === 0 ? (
   <NotFound  />
 ) : (

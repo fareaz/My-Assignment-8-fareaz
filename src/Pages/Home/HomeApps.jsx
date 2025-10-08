@@ -3,15 +3,14 @@ import React from "react";
 import useApps from "../../Hooks/useApps";
 import App from "../App";
 import { Link } from "react-router";
+import Loader from "../../Components/Loader";
 
 const HomeApps = () => {
   const { apps, loading } = useApps();
 
   if (loading) {
     return (
-      <div className="flex justify-center items-center min-h-[50vh]">
-        <progress className="progress w-56"></progress>
-      </div>
+      <Loader></Loader>
     );
   }
    const homeApps = apps.slice(0, 8);
@@ -25,7 +24,7 @@ const HomeApps = () => {
         {homeApps.map((app) => <App key={app.id} app={app} />)}
       </div>
         <div className="flex justify-center mt-8">
-            <Link to="/apps" className=" btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white font-bold">SHOW All </Link>
+            
         </div>
        
     </div>
