@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://logo.clearbit.com/whatsapp.com",
+    "title": "WhatsApp Messenger",
+    "companyName": "Whatsapp",
+    "id": 1,
+    "description": "WhatsApp Messenger is a popular daily-use app by Whatsapp.",
+    "size": 80,
+    "reviews": 330714,
+    "ratingAvg": 4.3,
+    "downloads": "25M",
+    "ratings": [
+      { "name": "1 star", "count": 41896 },
+      { "name": "2 star", "count": 42963 },
+      { "name": "3 star", "count": 56655 },
+      { "name": "4 star", "count": 91840 },
+      { "name": "5 star", "count": 97360 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/facebook.com",
+    "title": "Facebook",
+    "companyName": "Facebook",
+    "id": 2,
+    "description": "Facebook is a popular daily-use app by Facebook.",
+    "size": 170,
+    "reviews": 229534,
+    "ratingAvg": 4.0,
+    "downloads": "5M",
+    "ratings": [
+      { "name": "1 star", "count": 28337 },
+      { "name": "2 star", "count": 32909 },
+      { "name": "3 star", "count": 44876 },
+      { "name": "4 star", "count": 63143 },
+      { "name": "5 star", "count": 60026 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/instagram.com",
+    "title": "Instagram",
+    "companyName": "Instagram",
+    "id": 3,
+    "description": "Instagram is a popular daily-use app by Instagram.",
+    "size": 159,
+    "reviews": 439960,
+    "ratingAvg": 4.2,
+    "downloads": "3M",
+    "ratings": [
+      { "name": "1 star", "count": 51937 },
+      { "name": "2 star", "count": 62209 },
+      { "name": "3 star", "count": 81012 },
+      { "name": "4 star", "count": 120214 },
+      { "name": "5 star", "count": 124588 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/youtube.com",
+    "title": "YouTube",
+    "companyName": "Youtube",
+    "id": 4,
+    "description": "YouTube is a popular daily-use app by Youtube.",
+    "size": 102,
+    "reviews": 433056,
+    "ratingAvg": 4.5,
+    "downloads": "15M",
+    "ratings": [
+      { "name": "1 star", "count": 31267 },
+      { "name": "2 star", "count": 34414 },
+      { "name": "3 star", "count": 45873 },
+      { "name": "4 star", "count": 117350 },
+      { "name": "5 star", "count": 204152 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/gmail.com",
+    "title": "Gmail",
+    "companyName": "Gmail",
+    "id": 5,
+    "description": "Gmail is a popular daily-use app by Gmail.",
+    "size": 92,
+    "reviews": 322459,
+    "ratingAvg": 4.6,
+    "downloads": "7M",
+    "ratings": [
+      { "name": "1 star", "count": 20069 },
+      { "name": "2 star", "count": 24088 },
+      { "name": "3 star", "count": 36066 },
+      { "name": "4 star", "count": 100915 },
+      { "name": "5 star", "count": 141321 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/S7thDgzn/map.png",
+    "title": "Google Maps",
+    "companyName": "Google",
+    "id": 6,
+    "description": "Google Maps is a popular daily-use app by Google.",
+    "size": 235,
+    "reviews": 396381,
+    "ratingAvg": 4.7,
+    "downloads": "9M",
+    "ratings": [
+      { "name": "1 star", "count": 18953 },
+      { "name": "2 star", "count": 22226 },
+      { "name": "3 star", "count": 34139 },
+      { "name": "4 star", "count": 106028 },
+      { "name": "5 star", "count": 215035 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/spotify.com",
+    "title": "Spotify",
+    "companyName": "Spotify",
+    "id": 7,
+    "description": "Spotify is a popular daily-use app by Spotify.",
+    "size": 106,
+    "reviews": 219132,
+    "ratingAvg": 4.4,
+    "downloads": "4M",
+    "ratings": [
+      { "name": "1 star", "count": 17303 },
+      { "name": "2 star", "count": 20332 },
+      { "name": "3 star", "count": 30243 },
+      { "name": "4 star", "count": 72469 },
+      { "name": "5 star", "count": 78785 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/tiktok.com",
+    "title": "TikTok",
+    "companyName": "Tiktok",
+    "id": 8,
+    "description": "TikTok is a popular daily-use app by Tiktok.",
+    "size": 203,
+    "reviews": 388222,
+    "ratingAvg": 4.1,
+    "downloads": "2M",
+    "ratings": [
+      { "name": "1 star", "count": 53726 },
+      { "name": "2 star", "count": 53031 },
+      { "name": "3 star", "count": 68971 },
+      { "name": "4 star", "count": 100040 },
+      { "name": "5 star", "count": 112454 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/snapchat.com",
+    "title": "Snapchat",
+    "companyName": "Snapchat",
+    "id": 9,
+    "description": "Snapchat is a popular daily-use app by Snapchat.",
+    "size": 120,
+    "reviews": 152430,
+    "ratingAvg": 4.2,
+    "downloads": "4M",
+    "ratings": [
+      { "name": "1 star", "count": 18069 },
+      { "name": "2 star", "count": 20275 },
+      { "name": "3 star", "count": 27108 },
+      { "name": "4 star", "count": 46525 },
+      { "name": "5 star", "count": 40453 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/twitter.com",
+    "title": "X (Twitter)",
+    "companyName": "Twitter",
+    "id": 10,
+    "description": "X (Twitter) is a popular daily-use app by Twitter.",
+    "size": 82,
+    "reviews": 287233,
+    "ratingAvg": 3.9,
+    "downloads": 1209885011,
+    "ratings": [
+      { "name": "1 star", "count": 50715 },
+      { "name": "2 star", "count": 43819 },
+      { "name": "3 star", "count": 56925 },
+      { "name": "4 star", "count": 65087 },
+      { "name": "5 star", "count": 70587 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/telegram.org",
+    "title": "Telegram",
+    "companyName": "Telegram",
+    "id": 11,
+    "description": "Telegram is a popular daily-use app by Telegram.",
+    "size": 44,
+    "reviews": 462980,
+    "ratingAvg": 4.6,
+    "downloads": "7M",
+    "ratings": [
+      { "name": "1 star", "count": 24669 },
+      { "name": "2 star", "count": 25192 },
+      { "name": "3 star", "count": 39762 },
+      { "name": "4 star", "count": 121039 },
+      { "name": "5 star", "count": 252318 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/zoom.us",
+    "title": "Zoom",
+    "companyName": "Zoom",
+    "id": 12,
+    "description": "Zoom is a popular daily-use app by Zoom.",
+    "size": 82,
+    "reviews": 309996,
+    "ratingAvg": 4.5,
+    "downloads": "2M",
+    "ratings": [
+      { "name": "1 star", "count": 23322 },
+      { "name": "2 star", "count": 27631 },
+      { "name": "3 star", "count": 36353 },
+      { "name": "4 star", "count": 98054 },
+      { "name": "5 star", "count": 124636 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/netflix.com",
+    "title": "Netflix",
+    "companyName": "Netflix",
+    "id": 13,
+    "description": "Netflix is a popular daily-use app by Netflix.",
+    "size": 225,
+    "reviews": 418236,
+    "ratingAvg": 4.4,
+    "downloads": "7M",
+    "ratings": [
+      { "name": "1 star", "count": 34963 },
+      { "name": "2 star", "count": 37718 },
+      { "name": "3 star", "count": 53167 },
+      { "name": "4 star", "count": 126912 },
+      { "name": "5 star", "count": 165476 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/amazon.com",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon",
+    "id": 14,
+    "description": "Amazon Shopping is a popular daily-use app by Amazon.",
+    "size": 63,
+    "reviews": 346947,
+    "ratingAvg": 4.3,
+    "downloads": "5M",
+    "ratings": [
+      { "name": "1 star", "count": 34928 },
+      { "name": "2 star", "count": 38955 },
+      { "name": "3 star", "count": 49971 },
+      { "name": "4 star", "count": 105470 },
+      { "name": "5 star", "count": 118623 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/uber.com",
+    "title": "Uber",
+    "companyName": "Uber",
+    "id": 15,
+    "description": "Uber is a popular daily-use app by Uber.",
+    "size": 142,
+    "reviews": 323214,
+    "ratingAvg": 4.1,
+    "downloads": "1M",
+    "ratings": [
+      { "name": "1 star", "count": 46336 },
+      { "name": "2 star", "count": 40016 },
+      { "name": "3 star", "count": 51879 },
+      { "name": "4 star", "count": 89801 },
+      { "name": "5 star", "count": 95318 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/pinterest.com",
+    "title": "Pinterest",
+    "companyName": "Pinterest",
+    "id": 16,
+    "description": "Pinterest is a popular daily-use app by Pinterest.",
+    "size": 61,
+    "reviews": 262865,
+    "ratingAvg": 4.5,
+    "downloads": "13M",
+    "ratings": [
+      { "name": "1 star", "count": 18211 },
+      { "name": "2 star", "count": 22167 },
+      { "name": "3 star", "count": 31668 },
+      { "name": "4 star", "count": 86176 },
+      { "name": "5 star", "count": 104643 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/dropbox.com",
+    "title": "Dropbox",
+    "companyName": "Dropbox",
+    "id": 17,
+    "description": "Dropbox is a popular daily-use app by Dropbox.",
+    "size": 76,
+    "reviews": 225029,
+    "ratingAvg": 4.2,
+    "downloads": "4M",
+    "ratings": [
+      { "name": "1 star", "count": 24176 },
+      { "name": "2 star", "count": 25993 },
+      { "name": "3 star", "count": 37128 },
+      { "name": "4 star", "count": 70893 },
+      { "name": "5 star", "count": 66660 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/microsoft.com",
+    "title": "Microsoft Word",
+    "companyName": "Microsoft",
+    "id": 18,
+    "description": "Microsoft Word is a popular daily-use app by Microsoft.",
+    "size": 246,
+    "reviews": 354767,
+    "ratingAvg": 4.6,
+    "downloads": "2.1B",
+    "ratings": [
+      { "name": "1 star", "count": 19504 },
+      { "name": "2 star", "count": 23424 },
+      { "name": "3 star", "count": 35225 },
+      { "name": "4 star", "count": 109787 },
+      { "name": "5 star", "count": 166827 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/notion.so",
+    "title": "Notion",
+    "companyName": "Notion",
+    "id": 19,
+    "description": "Notion is a popular daily-use app by Notion.",
+    "size": 58,
+    "reviews": 116419,
+    "ratingAvg": 4.7,
+    "downloads": "35M",
+    "ratings": [
+      { "name": "1 star", "count": 6249 },
+      { "name": "2 star", "count": 7309 },
+      { "name": "3 star", "count": 11439 },
+      { "name": "4 star", "count": 33417 },
+      { "name": "5 star", "count": 58405 }
+    ]
+  },
+  {
+    "image": "https://logo.clearbit.com/duolingo.com",
+    "title": "Duolingo",
+    "companyName": "Duolingo",
+    "id": 20,
+    "description": "Duolingo is a popular daily-use app by Duolingo.",
+    "size": 47,
+    "reviews": 480645,
+    "ratingAvg": 4.8,
+    "downloads": "72M",
+    "ratings": [
+      { "name": "1 star", "count": 15753 },
+      { "name": "2 star", "count": 16777 },
+      { "name": "3 star", "count": 28984 },
+      { "name": "4 star", "count": 112174 },
+      { "name": "5 star", "count": 307957 }
+    ]
+  }
+]

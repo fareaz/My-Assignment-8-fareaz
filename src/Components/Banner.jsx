@@ -4,7 +4,7 @@ import { FaAppStoreIos, FaGooglePlay } from "react-icons/fa";
 
 const Banner = () => {
   return (
-    <div className="hero p-5">
+    <div className="hero p-5 bg-gray-50">
       <div className="hero-content text-center ">
         <div className="max-w-md">
           <h1 className="mb-5 text-3xl md:text-5xl font-bold">

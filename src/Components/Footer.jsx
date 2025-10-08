@@ -4,7 +4,7 @@ import { FaFacebook, FaGithub } from 'react-icons/fa';
 
 const Footer = () => {
     return (
-        <footer className="text-center p-10 bg-base-200 text-base-content rounded">
+        <footer className="text-center p-10  text-base-content rounded">
             <div className='flex flex-col md:flex-row items-center justify-between'>
                 <p className="font-bold">
                     HERO.IO 
