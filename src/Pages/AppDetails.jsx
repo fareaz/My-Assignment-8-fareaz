@@ -4,6 +4,16 @@ import useApps from "../Hooks/useApps";
 import DownLoad from "../assets/icon-downloads.png"
 import Reviews from "../assets/icon-review.png"
 import Ratings from "../assets/icon-ratings.png"
+import {
+  BarChart,
+  Bar,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  ResponsiveContainer,
+  Legend,
+} from "recharts";
 
 const AppDetails = () => {
   const { id } = useParams();
@@ -24,8 +34,8 @@ const AppDetails = () => {
   } = app || {};
 
   return (
-    <div className="px-6 py-10">
-      <div className="w-full  bg-white border border-gray-200 rounded-xl shadow-sm">
+    <div className="px-6 py-10 bg-gray-100 ">
+      <div className="mb-6">
         <div className="md:flex gap-5 p-5">
           <div>
             <img
@@ -90,12 +100,42 @@ const AppDetails = () => {
             <button className=" mt-4 rounded-md bg-emerald-500 px-4 py-2 text-white font-semibold  hover:bg-emerald-600 ">
                 Install Now <span className="ml-2 text-white/90">({size} MB)</span>
               </button>
+              
           </div>
         </div>
-
-        
+        <div className="h-px w-full bg-gray-200"></div>
       </div>
-      
+      <div className="w-full h-70  p-4 rounded-xl my-3 ">
+      <h3 className="text-sm font-semibold text-gray-800 mb-2">Ratings</h3>
+      <ResponsiveContainer width="100%" height="100%">
+        <BarChart
+          layout="vertical" 
+          data={ratings}
+          margin={{
+            top: 5,
+            right: 30,
+            left: 20,
+            bottom: 5,
+          }}
+        >
+          <CartesianGrid strokeDasharray="3 3" />
+          <XAxis type="number" />
+          <YAxis dataKey="name" type="category" />
+          <Tooltip />
+          <Bar
+            dataKey="count" 
+            fill="orange" 
+            barSize={20}
+            radius={[4, 4, 4, 4]} 
+          />
+        </BarChart>
+      </ResponsiveContainer>
+    </div>
+
+      <div className="mt-6 p-5 ">
+        <h2 className="text-lg font-semibold text-gray-900">Description:</h2>
+        <p className="text-gray-600 text-sm ">{description}</p>
+      </div>
     </div>
   );
 };

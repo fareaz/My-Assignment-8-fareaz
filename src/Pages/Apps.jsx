@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import useApps from "../Hooks/useApps";
 import App from "./App";
 import { IoIosSearch } from "react-icons/io";
+import Loader from "../Components/Loader";
+import NotFound from "./NotFound";
 
 const Apps = () => {
   const { apps, loading } = useApps();
@@ -35,16 +37,16 @@ const Apps = () => {
         </label>
       </div>
       {loading ? (
-        <div className="flex justify-center items-center min-h-[50vh]">
-          <progress className="progress w-56"></progress>
-        </div>
-      ) : (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {searchedApps.map((app) => (
-            <App key={app.id} app={app} />
-          ))}
-        </div>
-      )}
+  <Loader count={20} />
+) : searchedApps.length === 0 ? (
+  <NotFound  />
+) : (
+  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    {searchedApps.map((app) => (
+      <App key={app.id} app={app} />
+    ))}
+  </div>
+)}
     </div>
   );
 };
