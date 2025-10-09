@@ -27,10 +27,10 @@ const Routes = createBrowserRouter([
         path: "/installation",
         Component: Installation,
       },
-       {
-    path: "/app/:id",
-    element: <AppDetails />,
-  },
+      {
+        path: "/app/:id",
+        Component: AppDetails,
+      },
     ],
   },
 ]);

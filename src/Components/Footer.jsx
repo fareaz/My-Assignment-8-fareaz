@@ -16,7 +16,7 @@ const Footer = () => {
                     <p className='flex justify-center gap-2'><FaGithub /> <FaFacebook /> <BiLogoLinkedinSquare /></p>
                 </div>
             </div>
-            <h2>Copyright © 2025 - All right reserved</h2>
+            <h2 className='mt-2 text-white/70'>Copyright © 2025 - All right reserved</h2>
         </footer>   
     );
 };

@@ -18,10 +18,6 @@ const Apps = () => {
       setIsSearching(false);
     }, 400);
   };
-
-
-
-
   const trim = loadSearch.trim().toLocaleLowerCase()
   const searchedApps = trim
     ? apps.filter(app =>
@@ -29,6 +25,9 @@ const Apps = () => {
       )
     : apps
      
+    if (loading) {
+    return <Loader></Loader>;
+  }
   return (
     <div className="px-6 py-10 bg-gray-100">
       
@@ -51,7 +50,7 @@ const Apps = () => {
           />
         </label>
       </div>
-      {loading || isSearching  ? (
+      {isSearching  ? (
   <Loader />
 ) : searchedApps.length === 0 ? (
   <NotFound  />

@@ -66,7 +66,7 @@ const handleInstall = (id) => {
               Developed by
               <a
                 href="#"
-                className="text-indigo-600 hover:text-indigo-700 underline"
+                className="mr-2 text-blue-600 hover:text-blue-700 underline"
               >
                 {companyName}
               </a>
@@ -155,7 +155,7 @@ const handleInstall = (id) => {
 
       <div className="mt-6 p-5 ">
         <h2 className="text-lg font-semibold text-gray-900">Description:</h2>
-        <p className="text-gray-600 text-sm ">{description}</p>
+        <p className="text-black/50 text-sm ">{description}</p>
       </div>
     </div>
   );

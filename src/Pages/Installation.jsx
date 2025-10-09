@@ -6,13 +6,10 @@ import { FaStar } from "react-icons/fa";
 import Loader from "../Components/Loader";
 import { ToastContainer } from 'react-toastify';
 
-
-
 const Installation = () => {
   const { apps, loading } = useApps();
   const [installedApps, setInstalledApps] = useState([]);
   const [sortOrder, setSortOrder] = useState("downloads-desc"); 
-
 
   useEffect(() => {
     if (loading) return;
@@ -28,16 +25,10 @@ const Installation = () => {
   } else if (sortOrder === "downloads-desc") {
     visibleApps.sort((a,b) => (b.downloads - a.downloads));
   }
-
-
   const handleRemove = (id) => {
     removeFromInstalled(Number(id)); 
-    setInstalledApps((prev) => prev.filter((p) => p.id !== Number(id)));
-
- }
-
+    setInstalledApps((prev) => prev.filter((p) => p.id !== Number(id)));}
   if (loading) return <Loader></Loader>
-
   return (
     <div className="px-6 py-8">
         
