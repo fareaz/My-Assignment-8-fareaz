@@ -13,7 +13,6 @@ import {
   CartesianGrid,
   Tooltip,
   ResponsiveContainer,
-  Legend,
 } from "recharts";
 import {isAppInstalled, addToStoredDB} from "../Utility/getStoreData";
 import Loader from "../Components/Loader";
@@ -42,7 +41,6 @@ const AppDetails = () => {
 
 const handleInstall = (id) => {
   id?.preventDefault?.(); 
-  
   addToStoredDB(numId);      
   setInstalled(true); 
         

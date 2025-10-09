@@ -13,7 +13,7 @@ const NotFound = () => {
                 <h1 className='text-2xl font-bold'>OPPS!! APP NOT FOUND</h1>
                 <p className='text-gray-600'>The App you are requesting is not found on our system.  please try another apps</p>
                 <Link
-                            to="/apps"
+                            to="/"
                          className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white font-bold">GO Back</Link>
             </div>
 

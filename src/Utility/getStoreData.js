@@ -16,26 +16,24 @@ const getStoredApp = () => {
 };
 
 const addToStoredDB = (id) => {
-  const storedAPPData = getStoredApp().map(Number); 
+  const storedAPPData = getStoredApp().map(Number);
   const numericId = Number(id);
-
-  if (storedAPPData.includes(numericId)) {
-    toast.done("Already Installed");
-  } else {
-    storedAPPData.push(numericId);
-    localStorage.setItem("installed", JSON.stringify(storedAPPData));
-    toast.success("App Installed Successfully ");
-  }
+  storedAPPData.push(numericId);
+  localStorage.setItem("installed", JSON.stringify(storedAPPData));
+  toast.success("App Installed Successfully ");
 };
 const isAppInstalled = (id) => {
   const storedApps = getStoredApp().map(Number);
   return storedApps.includes(Number(id));
 };
 
- const removeFromInstalled = (id) => {
+const removeFromInstalled = (id) => {
   const storedAPPData = getStoredApp().map(Number);
+  toast.success("Uninstall Successfully ");
   const updated = storedAPPData.filter((appId) => appId !== Number(id));
+
   localStorage.setItem("installed", JSON.stringify(updated));
+  
 };
 
-export {getStoredApp, addToStoredDB,isAppInstalled,removeFromInstalled };
+export { getStoredApp, addToStoredDB, isAppInstalled, removeFromInstalled };

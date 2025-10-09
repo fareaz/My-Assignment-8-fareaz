@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useDeferredValue, useState } from "react";
 import useApps from "../Hooks/useApps";
 import App from "./App";
 import { IoIosSearch } from "react-icons/io";
@@ -7,12 +7,25 @@ import NotFound from "./NotFound";
 
 const Apps = () => {
   const { apps, loading } = useApps();
-  
   const [search, setSearch] = useState("");
-  const trim = search.trim().toLocaleLowerCase()
+  const loadSearch = useDeferredValue(search);
+  const [isSearching, setIsSearching] = useState(false);
+  const handleSearch = (e) => {
+    const value = e.target.value;
+    setSearch(value);
+    setIsSearching(true);
+    setTimeout(() => {
+      setIsSearching(false);
+    }, 400);
+  };
+
+
+
+
+  const trim = loadSearch.trim().toLocaleLowerCase()
   const searchedApps = trim
-    ? apps.filter(product =>
-        product.title.toLocaleLowerCase().includes(trim)
+    ? apps.filter(app =>
+        app.title.toLocaleLowerCase().includes(trim)
       )
     : apps
      
@@ -32,13 +45,13 @@ const Apps = () => {
             <IoIosSearch></IoIosSearch>
           <input
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={handleSearch}
             type="search"
-            placeholder="Search Products"
+            placeholder="Search Apps"
           />
         </label>
       </div>
-      {loading ? (
+      {loading || isSearching  ? (
   <Loader />
 ) : searchedApps.length === 0 ? (
   <NotFound  />

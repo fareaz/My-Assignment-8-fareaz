@@ -4,6 +4,9 @@ import useApps from "../Hooks/useApps";
 import { IoMdDownload } from "react-icons/io";
 import { FaStar } from "react-icons/fa";
 import Loader from "../Components/Loader";
+import { ToastContainer } from 'react-toastify';
+
+
 
 const Installation = () => {
   const { apps, loading } = useApps();
@@ -13,29 +16,31 @@ const Installation = () => {
 
   useEffect(() => {
     if (loading) return;
-    const storedIds = getStoredApp().map(Number);
-    const matched = apps.filter((app) => storedIds.includes(app.id));
+    const storId = getStoredApp().map(Number);
+    const matched = apps.filter((app) => storId.includes(app.id));
     setInstalledApps(matched);
   }, [apps, loading]);
 
-  let visibleApps = [...installedApps];
+  const visibleApps = [...installedApps];
 
   if (sortOrder === "downloads-asc") {
-    visibleApps.sort((a, b) => (a.downloads ?? 0) - (b.downloads ?? 0));
+    visibleApps.sort((a,b) => (a.downloads - b.downloads ));
   } else if (sortOrder === "downloads-desc") {
-    visibleApps.sort((a, b) => (b.downloads ?? 0) - (a.downloads ?? 0));
+    visibleApps.sort((a,b) => (b.downloads - a.downloads));
   }
 
 
   const handleRemove = (id) => {
     removeFromInstalled(Number(id)); 
-    setInstalledApps((prev) => prev.filter((p) => p.id !== Number(id))); 
-  };
+    setInstalledApps((prev) => prev.filter((p) => p.id !== Number(id)));
+
+ }
 
   if (loading) return <Loader></Loader>
 
   return (
     <div className="px-6 py-8">
+        
       <div className="flex flex-col items-center justify-center mb-6">
         <h1 className="text-3xl font-semibold text-gray-800 text-center">
           Your Installed Apps
@@ -57,12 +62,13 @@ const Installation = () => {
           >
             <option value="none">Sort by downloads</option>
             <option value="downloads-asc">Low - High</option>
-            <option value="downloads-desc">High  Low</option>
+            <option value="downloads-desc">High - Low</option>
           </select>
         </label>
       </div>
       {visibleApps.length > 0 ? (
         <div className="grid grid-cols-1 gap-6">
+          <ToastContainer/>
           {visibleApps.map((app) => (
             <div
               key={app.id}
@@ -93,7 +99,6 @@ const Installation = () => {
                   </div>
                 </div>
               </div>
-
               <button
                 type="button"
                 onClick={() => handleRemove(app.id)}
@@ -103,6 +108,7 @@ const Installation = () => {
               </button>
             </div>
           ))}
+          
         </div>
       ) : (
         <div className="text-center py-10">
