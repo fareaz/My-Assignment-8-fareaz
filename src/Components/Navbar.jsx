@@ -65,7 +65,7 @@ const links =
       </div>
       <div className="navbar-end">
         <a
-         href="https://github.com/yourusername"
+         href="https://github.com/fareaz"
          target="_blank"
          className="btn hover:text-black bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white font-bold"> <FaGithub /> Contribute</a>
       </div>
