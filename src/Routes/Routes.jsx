@@ -31,6 +31,10 @@ const Routes = createBrowserRouter([
         path: "/app/:id",
         Component: AppDetails,
       },
+      {
+        path: "*",
+        element: <ErrorPage></ErrorPage>,
+      },
     ],
   },
 ]);
