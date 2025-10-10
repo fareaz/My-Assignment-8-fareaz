@@ -2,7 +2,7 @@ import React from "react";
 import Navbar from "../Components/Navbar";
 import Footer from "../Components/Footer";
 import { Outlet } from "react-router";
-
+import { ToastContainer } from 'react-toastify';
 
 const MainLayOut = () => {
   return (
@@ -12,6 +12,7 @@ const MainLayOut = () => {
         <Outlet></Outlet>
       </div>
       <Footer></Footer>
+      <ToastContainer/>
     </div>
   );
 };

@@ -4,12 +4,12 @@ import useApps from "../Hooks/useApps";
 import { IoMdDownload } from "react-icons/io";
 import { FaStar } from "react-icons/fa";
 import Loader from "../Components/Loader";
-import { ToastContainer } from 'react-toastify';
+
 
 const Installation = () => {
   const { apps, loading } = useApps();
   const [installedApps, setInstalledApps] = useState([]);
-  const [sortOrder, setSortOrder] = useState("downloads-desc"); 
+  const [sortOrder, setSortOrder] = useState("none"); 
 
   useEffect(() => {
     if (loading) return;
@@ -26,8 +26,8 @@ const Installation = () => {
     visibleApps.sort((a,b) => (b.downloads - a.downloads));
   }
   const handleRemove = (id) => {
-    removeFromInstalled(Number(id)); 
-    setInstalledApps((prev) => prev.filter((p) => p.id !== Number(id)));}
+    removeFromInstalled(id); 
+    setInstalledApps(prev => prev.filter(p => p.id !== id))}
   if (loading) return <Loader></Loader>
   return (
     <div className="px-6 py-8">
@@ -59,7 +59,7 @@ const Installation = () => {
       </div>
       {visibleApps.length > 0 ? (
         <div className="grid grid-cols-1 gap-6">
-          <ToastContainer/>
+          
           {visibleApps.map((app) => (
             <div
               key={app.id}
@@ -92,6 +92,7 @@ const Installation = () => {
               </div>
               <button
                 type="button"
+                
                 onClick={() => handleRemove(app.id)}
                 className="mt-4  rounded-md bg-[#00D390] hover:bg-[#00d390b0] text-white font-semibold px-4 py-2 transition"
               >

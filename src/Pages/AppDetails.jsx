@@ -4,7 +4,7 @@ import useApps from "../Hooks/useApps";
 import DownLoad from "../assets/icon-downloads.png";
 import Reviews from "../assets/icon-review.png";
 import Ratings from "../assets/icon-ratings.png";
-import { ToastContainer } from 'react-toastify';
+
 import {
   BarChart,
   Bar,
@@ -112,7 +112,7 @@ const handleInstall = (id) => {
                 </div>
               </div>
             </div>
-            <ToastContainer  />
+            
           <button
   type="button"
   onClick={handleInstall}
